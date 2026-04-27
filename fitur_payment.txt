@@ -1,0 +1,4 @@
+Tahap Persiapan dan Kepatuhan (Pre-Development)
+Studi Kelayakan: Menentukan target pasar dan metode pembayaran yang akan didukung (kartu kredit, e-wallet, virtual account).
+Kepatuhan Hukum: Mendapatkan izin yang diperlukan, khususnya dari Bank Indonesia (BI) untuk Penyelenggara Jasa Sistem Pembayaran (PJSP).
+Sertifikasi Keamanan: Memastikan standar keamanan data industri kartu pembayaran terpenuhi, seperti PCI DSS (Payment Card Industry Data Security Standard). 
