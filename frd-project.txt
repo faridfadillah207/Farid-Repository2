@@ -1,0 +1,11 @@
+Dasar-Dasar Web (Pondasi Utama) 
+
+Tools & Version Control
+- Git & GitHub: Wajib untuk mengelola versi kode dan kolaborasi.
+- Terminal/CLI: Dasar-dasar perintah command line.
+- Package Managers: NPM, Yarn, atau PNPM.
+
+Layanan Pembayaran & Bisnis: Memproses transaksi, otorisasi, dan settlement.
+Integrasi API: Menghubungkan gateway dengan bank mitra dan metode pembayaran (e-wallet/VA).
+Portal Admin/Merchant: Dashboard untuk pemantauan transaksi.
+
