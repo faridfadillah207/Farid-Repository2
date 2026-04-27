@@ -1,5 +1,6 @@
 Dasar-Dasar Web (Pondasi Utama) 
-- Internet: Memahami cara kerja web, HTTP, DNS, dan Hosting.
-- HTML: Struktur halaman, semantic HTML, dan aksesibilitas.
-- CSS: Styling, Flexbox, Grid, dan Responsive Design (membuat web rapi di HP/Desktop).
-- JavaScript: DOM manipulation, ES6+, API (fetch/fetch),
+
+Tools & Version Control
+- Git & GitHub: Wajib untuk mengelola versi kode dan kolaborasi.
+- Terminal/CLI: Dasar-dasar perintah command line.
+- Package Managers: NPM, Yarn, atau PNPM.
